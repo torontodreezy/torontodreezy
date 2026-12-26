@@ -9,12 +9,13 @@
 </p>
 
 ---
-
 ### About me
 
-Software Engineering student at NRNU MEPhI,
-focused on machine learning, deep learning
-and artificial intelligence research.
+Software Engineering student at NRNU MEPhI
+with a focus on machine learning and deep learning.
+
+Interested in model optimization, natural language
+processing, and experimental ML research.
 
 ### Contact
 
