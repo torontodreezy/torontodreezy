@@ -1,7 +1,7 @@
 <h1 align="center">Radmir Shagaliev</h1>
 
 <p align="center">
-  <b>Machine Learning · Applied AI · Software Engineering</b>
+  <b>Machine Learning · Deep Learning · Software Engineering</b>
 </p>
 
 <p align="center">
@@ -14,4 +14,4 @@
 
 Software Engineering student at NRNU MEPhI,
 focused on machine learning, deep learning
-and applied AI research.
+and artificial intelligence research.
