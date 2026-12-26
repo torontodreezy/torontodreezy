@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Radmir Shagaliev</h1>
 
-<!--
-**torontodreezy/torontodreezy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Machine Learning · Applied AI · Software Engineering</b>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  National Research Nuclear University MEPhI
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About me
+
+Software Engineering student at NRNU MEPhI,
+focused on machine learning, deep learning
+and applied AI research.
