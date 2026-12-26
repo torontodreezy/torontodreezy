@@ -15,3 +15,7 @@
 Software Engineering student at NRNU MEPhI,
 focused on machine learning, deep learning
 and artificial intelligence research.
+
+### Contact
+
+[torontodreezyprod@gmail.com](mailto:torontodreezyprod@gmail.com)
